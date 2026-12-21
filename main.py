@@ -60,6 +60,20 @@ def anchor_check(line: str) -> dict:
             "in_order": positions == sorted(positions)}
 
 
+def clause_profile(line: str) -> dict:
+    """Denial, gravity test, counter-sue: the cat's legal defence."""
+    beats = ("didn't knock it over", "testing gravity", "apologize")
+    positions = [line.index(b) for b in beats]
+    return {
+        "beats": list(beats),
+        "beat_positions": positions,
+        "in_order": positions == sorted(positions),
+        "denies_first": line.startswith("I didn't"),
+        "gravity_failed": "it failed" in line,
+        "edge_blamed": "close to the edge" in line,
+    }
+
+
 def audit(line: str) -> dict:
     """Full deterministic audit of the entry's shape and anchors."""
     report = {
@@ -74,6 +88,7 @@ def audit(line: str) -> dict:
     }
     report.update(word_stats(line))
     report["anchors"] = anchor_check(line)
+    report["clauses"] = clause_profile(line)
     return report
 
 
