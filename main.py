@@ -1,7 +1,7 @@
 """The Funniest One-Line Excuse Your Cat Gave for Knocking It Over.
 
 Draft thinking, kept with the entry. First draft had the cat blaming the dog; funny, but the cat was not even in the room in that version.
-Revision lets the cat deny, reframe, and counter-sue in one breath: gravity failed the test and the shelf owes an apology.
+Revision (second pass) lets the cat deny, reframe, and counter-sue in one breath: gravity failed the test and the shelf owes an apology.
 
 Gate: 1 to 280 characters, one line. The audit layer
 (--selftest / --audit) re-derives length, anchors, word shape and a
